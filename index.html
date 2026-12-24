@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fact Snacks explainer shorts</title>
+<meta name="claude:search" content="A one-page portfolio for custom 3D cartoon explainer shorts made for Reels, TikTok and YouTube Shorts. It plays a 30-second showreel and five finished sample shorts, and lists what a client gets, how an order runs and the packages on offer. Bright sky-blue page with bold poster lettering, like a small animation studio's landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--sky:light-dark(#9fd0f0,#10283a);--bg:light-dark(#ffffff,#0e1419);--ink:light-dark(#111418,#f2f4f6);--soft:light-dark(#3c4650,#b8c2cc);
+--panel:light-dark(#eef6fc,#16202a);--sun:#ffd600;--jacket:#f2762e;--line:light-dark(#d5e3ee,#24323f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;letter-spacing:.2px;margin:0}
+h1{font-size:clamp(40px,5.6vw,72px);line-height:1.1}
+h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:12px}
+p{margin:0 0 14px;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px max(5vw,16px);background:var(--sky)}
+nav b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;letter-spacing:.3px}
+nav div{display:flex;gap:20px;flex-wrap:wrap}
+nav div a{text-decoration:none;font-weight:700}
+nav div a:hover{text-decoration:underline}
+.hero{background:var(--sky);padding-top:8px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1 em{display:inline-block;font-style:normal;background:var(--sun);color:#111418;padding:.08em .18em .1em;margin-top:.14em;border-radius:6px}
+.lead{font-size:clamp(18px,1.6vw,21px);margin:22px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid #111418}
+.btn.main{background:var(--sun);color:#111418}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn:focus-visible,video:focus-visible,button:focus-visible{outline:3px solid var(--jacket);outline-offset:3px}
+.phone{justify-self:center;width:min(100%,360px);aspect-ratio:9/16;max-height:78vh;background:#111418;border-radius:34px;padding:10px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.phone video{width:100%;height:100%;border-radius:26px;background:#000;display:block;object-fit:cover}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:30px;font-weight:700}
+.facts span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--jacket);margin-right:8px;vertical-align:1px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px;margin-top:28px}
+.card video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#000;display:block}
+.card h3{font-size:18px;margin:12px 0 4px;line-height:1.25}
+.card p{font-size:15px;color:var(--soft);margin:0}
+.get{background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+ul.tick{list-style:none;padding:0;margin:8px 0 0}
+ul.tick li{padding:10px 0 10px 34px;border-bottom:1px solid var(--line);position:relative}
+ul.tick li::before{content:"";position:absolute;left:4px;top:17px;width:14px;height:8px;border-left:3px solid var(--jacket);border-bottom:3px solid var(--jacket);transform:rotate(-45deg)}
+ol.steps{list-style:none;padding:0;margin:8px 0 0;counter-reset:s}
+ol.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+ol.steps li::before{counter-increment:s;content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800}
+ol.steps small{display:block;color:var(--soft);font-size:15px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:28px}
+.plan{border:2px solid var(--ink);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.plan.hot{background:var(--sun);color:#111418;border-color:#111418}
+.plan .big{font-size:34px;margin-bottom:6px}
+.plan ul{padding-left:20px;margin:10px 0 18px;flex:1}
+.plan li{margin:5px 0}
+.plan .btn{align-self:flex-start}
+.plan.hot .btn{background:#111418;color:var(--sun)}
+.contact{background:var(--ink);color:var(--bg)}
+.contact .btn{border-color:var(--sun)}
+.contact .btn.alt{color:var(--bg);border-color:var(--bg)}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);background:var(--bg)}
+@media(max-width:820px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.phone{width:min(100%,320px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><b>Fact Snacks</b><div><a href="#work">Work</a><a href="#how">How it works</a><a href="#packages">Packages</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Your product, <em>explained in<br>60 seconds.</em></h1>
+      <p class="lead">Custom 3D cartoon explainer shorts for Reels, TikTok and YouTube Shorts. We write the script, record the voice-over, build the animated world and deliver a captioned, ready-to-post video.</p>
+      <div class="btns"><a class="btn main" href="#contact">Get a quote</a><a class="btn alt" href="#work">See the work</a></div>
+      <div class="facts"><span>45–75 second vertical videos</span><span>Script approved before we animate</span><span>Delivered in about a week</span></div>
+    </div>
+    <div class="phone"><video id="reel" src="v/showreel.mp4" poster="v/showreel.jpg" autoplay muted loop playsinline controls preload="auto" aria-label="Showreel: the opening seconds of five explainer shorts"></video></div>
+  </div>
+</header>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Recent shorts</h2>
+    <p>Each one turns a question people actually ask into a story with characters, numbers on screen and a clear payoff. Tap any short to play it with sound.</p>
+    <div class="grid" id="grid"><noscript>Five sample shorts play here when scripts are on.</noscript></div>
+  </div>
+</section>
+
+<section class="band get" id="how">
+  <div class="wrap two">
+    <div>
+      <h2>What you get</h2>
+      <ul class="tick">
+        <li>A researched script, with every number traced to a source</li>
+        <li>A natural, expressive AI voice-over in English</li>
+        <li>A custom 3D cartoon scene with characters, camera moves and on-screen graphics</li>
+        <li>An original music bed and sound effects, mixed for phones</li>
+        <li>Burned-in captions and your handle as a watermark</li>
+        <li>A thumbnail, plus a title, caption and hashtags to post with</li>
+        <li>A 1440×2560 MP4, ready for Reels, TikTok and Shorts</li>
+      </ul>
+    </div>
+    <div>
+      <h2>How an order runs</h2>
+      <ol class="steps">
+        <li><div><b>Brief</b><small>You send the topic or product, the audience and any must-say facts.</small></div></li>
+        <li><div><b>Script</b><small>We send a script with its sources. Nothing is animated until you approve it.</small></div></li>
+        <li><div><b>Voice and storyboard</b><small>The voice-over is recorded and the key frames are shared for a quick look.</small></div></li>
+        <li><div><b>Animation and sound</b><small>The full short is rendered, scored and captioned.</small></div></li>
+        <li><div><b>Two rounds of changes</b><small>Then you get the final files, thumbnail and post copy.</small></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="packages">
+  <div class="wrap">
+    <h2>Packages</h2>
+    <p>Prices depend on the topic and how many scenes it needs. Tell us what you have in mind and we will send a fixed quote.</p>
+    <div class="plans">
+      <div class="plan"><div class="big">Single short</div><ul><li>One 45–75 second short</li><li>Script, voice, animation, captions, sound</li><li>Thumbnail and post copy</li><li>Two rounds of changes</li></ul><a class="btn alt" href="#contact">Ask for a quote</a></div>
+      <div class="plan hot"><div class="big">Monthly pack of 4</div><ul><li>Four shorts a month on a shared look</li><li>A lower price per short</li><li>A recurring cast and setting for your brand</li><li>Priority turnaround</li></ul><a class="btn" href="#contact">Ask for a quote</a></div>
+      <div class="plan"><div class="big">Add-ons</div><ul><li>Your brand colours and logo in the scene</li><li>A 16:9 cut for YouTube and websites</li><li>Extra languages with the same voice</li><li>Longer explainers, up to 3 minutes</li></ul><a class="btn alt" href="#contact">Ask for a quote</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Have something people find hard to understand?</h2>
+    <p>Send a message with your topic or product. We will reply with a script idea and a quote.</p>
+    <div class="btns">
+      <a class="btn main" href="https://www.instagram.com/factsnackschannel/">Message on Instagram</a>
+      <a class="btn alt" href="https://www.youtube.com/@FactSnacksChannel">See the YouTube channel</a>
+    </div>
+  </div>
+</section>
+
+<footer>Sample shorts are our own channel's videos. Brand names in them are spoken only, as part of the explanation.</footer>
+
+<script>
+{
+  const shorts = [
+    ["airline", "Why airlines sell more tickets than seats", "Overbooking, no-show predictions and what happens when everyone turns up."],
+    ["card", "What happens when you tap your card", "The trip a payment message takes through three companies in a few seconds."],
+    ["piracy", "How a pirated movie gives away its seat", "The hidden marks that lead a studio back to the exact cinema seat."],
+    ["konigsberg", "The Seven Bridges of Königsberg", "A puzzle short: can you cross every bridge exactly once?"],
+    ["bridge", "74 soldiers broke a bridge by walking", "Resonance, told as a story from 1831."]
+  ];
+  const grid = document.getElementById("grid");
+  grid.innerHTML = shorts.map(([id, t, d]) =>
+    `<article class="card"><video src="v/${id}.mp4" poster="v/${id}.jpg" controls playsinline preload="none" aria-label="${t}"></video><h3>${t}</h3><p>${d}</p></article>`).join("");
+  // only one video plays at a time
+  document.addEventListener("play", e => {
+    for (const v of document.querySelectorAll("video")) if (v !== e.target && !v.paused) v.pause();
+  }, true);
+}
+</script>
+</body>
+</html>
